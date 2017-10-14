@@ -1,4 +1,4 @@
-Stitches provides support for structured error messages.  Consumer want these so that they can cleanly handle errors from the service you are building.  
+Stitches provides support for structured error messages.  Consumers want these so that they can cleanly handle errors from the service you are building.  
 
 The error format you want to send is like so:
 
