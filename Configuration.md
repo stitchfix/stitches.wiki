@@ -1,6 +1,6 @@
 In general, you shouldn't need to configure stitches itself, but you can if you like.
 
-When you ran the generator during [[Setup]], an initialize should've been created in `config/initializers/stitches.rb`.  This is where you can specify configuration.
+When you ran the generator during [[Setup]], an initializer should've been created in `config/initializers/stitches.rb`.  This is where you can specify configuration.
 
 ```ruby
 Stitches.configure do |configuration|
