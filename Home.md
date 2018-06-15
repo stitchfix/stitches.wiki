@@ -6,5 +6,6 @@ Stitches is a simple gem to make writing APIs in Rails straightforward.
 * [[Configuration]]
 * [[Writing an API Method]]
 * [[Error Handling]]
+* [[Deprecating API Endpoints]]
 * [[How Auth Works|Auth]]
 * [[Testing]]
