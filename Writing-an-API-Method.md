@@ -37,6 +37,10 @@ end
 
 This should be the way you start every implementation.  Always  ask if you can just do it the regular Rails way.  The only difference between this and vanilla rails is that we are rendering JSON, and using Stitches [[error handling|Error Handling]].
 
+Note that our JSON format is simply whatever `to_json` would produce.  You may think we are "just exposing our database", but this is part of Rails' design.  Our API reflects our domain, which is also reflected in our database design.  Just because it mirrors a database table now doesn't mean it has to in the future.  You should have [[tests|Testing]] to cover your API anyway, and they will detect if you modify your database in a way that breaks your API.
+
+Also note that we aren't recommending something like Active Model Serializers here.  Ideally there is exactly one representation of your domain model, and that representation is, by default, `to_json`, as implemented by Rails.  JSON serialization may be a bottleneck for you someday, but that day is not today.  Don't complicate your life with fancy JSON libraries unless you need them. If you need something custom, it's very easy to [[customize the JSON|JSON Serialization]].
+
 Next, we need to view an order.
 
 ## Canonical `show` method
