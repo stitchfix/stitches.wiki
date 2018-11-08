@@ -182,7 +182,7 @@ end
 
 And then `Order` can be an ActiveModel if we need all the validation goodies like above, or if we dont' need that, we can use an [`ImmutableStruct`](https://github.com/stitchfix/immutable-struct)
 
-```
+```ruby
 require "immutable-struct"
 Order = ImmutableStruct.new(
   :id,
