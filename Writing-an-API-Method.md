@@ -65,7 +65,7 @@ Editing an order is much like creating one, but for completeness, let's implemen
 ## Canonical `update` method
 
 ```ruby
-def create
+def update
   order = Order.find(params[:id])
   order.update(order_params)
   if order.valid?
@@ -84,7 +84,7 @@ Deleting an order is also simple:
 ## Canonical `destroy` method
 
 ```ruby
-def create
+def destroy
   order = Order.find(params[:id])
   order.destroy
   head :ok
