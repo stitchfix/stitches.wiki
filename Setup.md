@@ -31,7 +31,7 @@
 
 You are now ready to [[write your first API|Writing an API Method]].  You  might also want to know [[what all that just did|Features of Stitches]]
 
-## Upgrading from older verison of Stitches
+## Upgrading from older version of Stitches
 
 If you have used stitches before the `enabled` field was added to `ApiClients`, you need to add that field to your database.  You can do this by running
 the included generator:
