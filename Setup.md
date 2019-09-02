@@ -1,4 +1,4 @@
-1. Add to your Gemfile:
+1. Add the following to your Gemfile:
 
    ```ruby
    gem "stitches"
@@ -31,10 +31,9 @@
 
 You are now ready to [[write your first API|Writing an API Method]].  You  might also want to know [[what all that just did|Features of Stitches]]
 
-## Upgrading from older version of Stitches
+## Upgrading from an older version of Stitches
 
-If you have used stitches before the `enabled` field was added to `ApiClients`, you need to add that field to your database.  You can do this by running
-the included generator:
+If you have used stitches before, the `enabled` field was added to `ApiClients`, and you need to add that field to your database.  You can do this by running the included generator:
 
 ```
 rails g stitches:add_enabled_to_api_clients
