@@ -5,7 +5,7 @@ This allows developers to indicate if an endopint is deprecated, when it will be
 Suppose you have a kittens-service and its endpoint `GET /api/floof_monsters` is going to be deprecated on May 4, 2019 (but you still want to keep `GET /api/floof_monsters/:id`).  You'd use `deprecated` method from `Stitches::Deprecation` like so:
 
 ```ruby
-class Api::V1::FloofMonstersController << ApiController
+class Api::V1::FloofMonstersController < ApiController
   # ApiController includes the Stitches::Deprecation module already
 
   def index
@@ -43,7 +43,7 @@ The `show_deprecation` expectation will check that the Sunset header is being ad
 To then *retire* your endpoint, use `gone!` from the same `Stitches::Deprecation` module:
 
 ```ruby
-class Api::V1::FloofMonstersController << ApiController
+class Api::V1::FloofMonstersController < ApiController
 
   def index
     gone!
